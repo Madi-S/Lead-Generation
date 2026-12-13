@@ -2,6 +2,7 @@
 
 > [!IMPORTANT]
 > This project is not currently maintained. It is uncertain whether the project will be maintained again or completely restructured in the future.
+> 
 > However, you are more than welcome to open issues, contribute, and share suggestions.
 
 ---
